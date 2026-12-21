@@ -1,0 +1,11 @@
+{
+  "name": "donde-quedo",
+  "displayName": "Dónde quedó",
+  "version": "1.0.0",
+  "description": "Closes every task that changed files with a short block linking each file Claude touched, and builds a local index page of your projects. Works in the language you speak.",
+  "author": { "name": "Two M Lab", "url": "https://twomlab.com" },
+  "homepage": "https://github.com/kariael/two-m-lab-skills",
+  "repository": "https://github.com/kariael/two-m-lab-skills",
+  "license": "MIT",
+  "keywords": ["productivity", "files", "links", "index", "español"]
+}

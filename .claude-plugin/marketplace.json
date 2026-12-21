@@ -1,0 +1,9 @@
+{
+  "name": "two-m-lab",
+  "owner": { "name": "Two M Lab", "url": "https://twomlab.com" },
+  "metadata": { "description": "Skills de diseño y trabajo diario para Claude, hechas por Two M Lab." },
+  "plugins": [
+    { "name": "donde-quedo", "source": "./plugins/donde-quedo", "description": "Al terminar cada tarea, Claude te deja el link de cada archivo que tocó. Incluye un índice de tus proyectos." },
+    { "name": "revision-rapida", "source": "./plugins/revision-rapida", "description": "Una revisión de diseño de una página en una pasada: hasta cinco problemas, con evidencia y cómo arreglarlos." }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "revision-rapida",
+  "displayName": "Revisión rápida",
+  "version": "1.0.0",
+  "description": "A single-pass design review of one page: up to five real problems, each with evidence and a fix. Works in the language you speak.",
+  "author": { "name": "Two M Lab", "url": "https://twomlab.com" },
+  "homepage": "https://github.com/kariael/two-m-lab-skills",
+  "repository": "https://github.com/kariael/two-m-lab-skills",
+  "license": "MIT",
+  "keywords": ["design", "ux", "review", "accessibility", "español"]
+}
