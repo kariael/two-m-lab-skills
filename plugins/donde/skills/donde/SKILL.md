@@ -1,17 +1,17 @@
 ---
-name: donde-quedo
+name: donde
 description: Ends a task with a short block that links every file Claude created, edited, moved or deleted, and builds a local index page of the user's projects. Use at the end of any task that changed files, and when the user asks "¿dónde quedó?", "where did you leave it?", "what did you change?", or asks for an index of their projects.
 ---
 
-# Dónde quedó
+# Dónde
 
-The user should never have to look for what you made. Write the block in the user's language.
+The user should never have to look for what you made. The block is in Spanish. If the user writes in another language, translate the columns and lines and keep the title.
 
 ## The closing block
 
 End the reply with this, as a Markdown quote. Never put it inside a code block: links do not open there.
 
-> #### ◆ Dónde quedó
+> #### ◆ Dónde
 >
 > **[Ver el resultado ↗](http://localhost:3000)** · **[Abrir carpeta ↗](src/pages)**
 >
@@ -21,8 +21,6 @@ End the reply with this, as a Markdown quote. Never put it inside a code block: 
 >
 > **Sigue:** revisar el texto del botón
 
-In English the title is "◆ Where it landed", the columns are "File" and "What changed", and the last line is "Next".
-
 Rules:
 
 1. One row per file, with the file name as the link and one short line on what changed. With more than eight files, list the most important ones, then one row with the folder link and the count of the rest.
@@ -31,7 +29,7 @@ Rules:
 4. "Ver el resultado" appears only when there is something to look at, such as a page or an image, and the link opens the new version. Link the local file directly, or a localhost address only if that server is responding. "Abrir carpeta" links the folder that holds the changed files; leave it out when that is the working folder itself.
 5. A deleted file is listed without a link, marked as deleted. A moved file links to its new place.
 6. "Sigue" is one line: the next step, or the decision you need. Leave it out if there is none.
-7. No block when nothing changed.
+7. No block when nothing changed. One block per reply, even if the "Where" plugin is also installed.
 
 ## The project index
 

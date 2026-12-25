@@ -1,8 +1,8 @@
-# Dónde quedó
+# Dónde
 
-Le pides algo a Claude y luego no sabes dónde lo dejó. Con este plugin, cada tarea que cambia archivos termina con un bloque como este:
+En Two M Lab le pedíamos algo a Claude y luego había que buscar dónde lo había dejado. Hicimos esto para resolverlo: cada tarea que cambia archivos termina con un bloque como este:
 
-> #### ◆ Dónde quedó
+> #### ◆ Dónde
 >
 > | Archivo | Qué cambió |
 > |---|---|
@@ -19,7 +19,7 @@ También arma un índice de tus proyectos. Pídelo así: «Haz un índice de los
 
 ```
 /plugin marketplace add kariael/two-m-lab-skills
-/plugin install donde-quedo@two-m-lab
+/plugin install donde@two-m-lab
 ```
 
 Abre una sesión nueva para que empiece a funcionar.
@@ -31,6 +31,6 @@ Abre una sesión nueva para que empiece a funcionar.
 
 ## In English
 
-Every task that changes files ends with a block linking each file Claude touched. It can also build a local index page of your projects. The block follows the language you speak; the index page is in Spanish.
+Every task that changes files ends with a block linking each file Claude touched. It can also build a local index page of your projects. For the version in English, install [Where](../where).
 
 Hecho por Ariel Morales · [Two M Lab](https://twomlab.com) · Licencia MIT

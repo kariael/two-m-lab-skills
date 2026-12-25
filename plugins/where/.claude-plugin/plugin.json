@@ -1,0 +1,11 @@
+{
+  "name": "where",
+  "displayName": "Where",
+  "version": "1.0.0",
+  "description": "Closes every task that changed files with a short block linking each file Claude touched, and builds a local index page of your projects. In English; the Spanish version is the \"donde\" plugin.",
+  "author": { "name": "Two M Lab", "url": "https://twomlab.com" },
+  "homepage": "https://github.com/kariael/two-m-lab-skills",
+  "repository": "https://github.com/kariael/two-m-lab-skills",
+  "license": "MIT",
+  "keywords": ["productivity", "files", "links", "index", "english"]
+}

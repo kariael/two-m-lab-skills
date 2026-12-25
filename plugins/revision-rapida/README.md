@@ -1,6 +1,6 @@
 # Revisión rápida
 
-Claude revisa una página y te dice hasta cinco problemas reales, con la evidencia y el cambio exacto para arreglar cada uno. Revisa claridad, acción principal, lectura, móvil, accesibilidad y confianza.
+En Two M Lab la usamos como primera pasada, antes de revisar nosotros. Señala hasta cinco problemas reales de una página, con la evidencia y el cambio exacto para arreglar cada uno. Revisa claridad, acción principal, lectura, móvil, accesibilidad y confianza.
 
 Pídelo así:
 

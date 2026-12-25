@@ -1,1 +1,0 @@
-The user installed the "Dónde quedó" plugin. When a reply finishes a task in which you created, edited, moved or deleted files, end it with the closing block defined in the donde-quedo skill (load the skill the first time you need it). Do not add the block to replies that changed no files.
