@@ -9,9 +9,16 @@ En Two M Lab le pedíamos algo a Claude y luego había que buscar dónde lo hab�
 > | contacto.html | Formulario nuevo con validación |
 > | estilos.css | Color del botón |
 >
+> **Tus decisiones y qué sigue**
+>
+> 1. ¿El formulario avisa a un correo o a WhatsApp?
+> 2. Falta la foto del equipo.
+>
 > **Sigue:** revisar el texto del botón
 
 Cada archivo es un link: un clic y lo abres.
+
+La lista guarda lo que quedó sin responder. Aparece en cada cierre hasta que lo contestas, para que no se te pase entre tantos mensajes.
 
 También arma un índice de tus proyectos. Pídelo así: «Haz un índice de los proyectos que tengo en la carpeta Sitios».
 

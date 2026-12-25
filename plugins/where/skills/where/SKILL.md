@@ -19,6 +19,11 @@ End the reply with this, as a Markdown quote. Never put it inside a code block: 
 > |---|---|
 > | [contact.html](src/pages/contact.html) | New form with validation |
 >
+> **Your decisions and what is next**
+>
+> 1. Should the form notify an email or WhatsApp?
+> 2. The team photo is missing.
+>
 > **Next:** review the button text
 
 Rules:
@@ -28,8 +33,9 @@ Rules:
 3. Only list files you actually changed in this task. If a file may not exist, check before linking it.
 4. "See the result" appears only when there is something to look at, such as a page or an image, and the link opens the new version. Link the local file directly, or a localhost address only if that server is responding. "Open folder" links the folder that holds the changed files; leave it out when that is the working folder itself.
 5. A deleted file is listed without a link, marked as deleted. A moved file links to its new place.
-6. "Next" is one line: the next step, or the decision you need. Leave it out if there is none.
-7. No block when nothing changed. One block per reply, even if the "Dónde" plugin is also installed.
+6. "Your decisions and what is next" is the running list of what waits on the user: questions you asked that they have not answered, choices they left for later, and things only they can provide. Numbered, one short line each, most urgent first. Carry every open item forward to the next block, and drop it only when the user answers it, does it, or says to forget it. With more than five, show the five most urgent and say how many more there are; list them all when asked "what is pending on me?". Never invent items, and leave the section out when nothing is open.
+7. "Next" is one line: what you will do next. Leave it out if there is nothing.
+8. No block when nothing changed, unless the user asks what is pending. One block per reply, even if the "Dónde" plugin is also installed.
 
 ## The project index
 

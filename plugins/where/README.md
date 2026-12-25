@@ -9,9 +9,16 @@ At Two M Lab we would ask Claude for something, then go looking for the file. We
 > | contact.html | New form with validation |
 > | styles.css | Button color |
 >
+> **Your decisions and what is next**
+>
+> 1. Should the form notify an email or WhatsApp?
+> 2. The team photo is missing.
+>
 > **Next:** review the button text
 
 Each file is a link: one click and it opens.
+
+The list keeps whatever you have not answered yet. It comes back in every block until you do, so nothing gets lost between messages.
 
 It also builds an index of your projects. Ask for it like this: "Make an index of the projects in my Sites folder".
 
